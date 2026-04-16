@@ -10,3 +10,13 @@ body{
     width: 90%;
     border: 1px solid black;
 }
+.orta {
+    height: 50%;
+    width: 90%;
+    border: 1px solid red;
+}
+.alt {
+    height: 15%;
+    width: 90%;
+    border: 1px solid green;
+}m
